@@ -34,4 +34,5 @@ The MVP scope is to simply have a website that has the vegetarian+eggless food o
 - [X] Add caching to make the server more efficient
 
 ## Demo 
+<video src="https://github.com/shahmilav/purdue-veg/demo.mov" width="80%" controls></video>
 See a working demo on YouTube [here]().
